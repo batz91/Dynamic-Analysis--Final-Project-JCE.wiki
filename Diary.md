@@ -2,7 +2,7 @@ In this diary we will document our meetings and planning for the future.
 
 ***
 
-#Meetings
+**# Meetings**
 
 
 **Date:** 27.9.17 <br>
