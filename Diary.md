@@ -5,9 +5,9 @@ In this diary we will document our meetings and planning for the future.
 Meetings
 
 
-Date: 27.9.17
-Houre: 10:00
-Location: Vicarius office
+Date: 27.9.17 <br>
+Houre: 10:00 <br>
+Location: Vicarius office <br>
 
 In this meeting we met for the first time with Vicarius founders and where explain about
 the company and what they do. We also discussed about some options that they have to offer
