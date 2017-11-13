@@ -6,7 +6,7 @@ In this diary we will document our meetings and planning for the future.
 
 
 **Date:** 27.9.17 <br>
-**Houre:** 10:00 <br>
+**Hour:** 10:00 <br>
 **Location:** Vicarius office <br>
 
 In this meeting we met for the first time with Vicarius founders and where explain about
@@ -21,7 +21,7 @@ We chose to work on option number 1 because we found it to be the most challengi
 ***
 
 **Date:** 26.10.17<br>
-**Houre:** 10:00 <br>
+**Hour:** 10:00 <br>
 **Location:** Vicarius office <br>
 
 We met with Yossi and Roiy which is the CTO of Vicarius. They explained us about how<br>
@@ -31,10 +31,10 @@ beginning.<br> Roiy showed us the progress they have made so far and which tools
 ***
 
 **Date:** 6.11.17
-**Houre:** 13:30
+**Hour:** 13:30
 **Location:** Azrieli Collage
 
 We introduced the project to Shimrit and explained her what exactly our plan for the beginning.<br>
 Shimrit gave us some comments and focused us on the important part of the project.<br>
-We understood the scale of this project and that we have to minimise the part that maps system calls<br>
+We understood the scale of this project and that we have to minimise the part that maps<br> system calls
 for each process and focus on one to five process in order for us to complete the project on time.
