@@ -26,4 +26,4 @@ We chose to work on option number 1 because we found it to be the most challengi
 
 We met with Yossi and Roy which is the CTO of Vicarius. They explained us about how
 they want the project to look like which programs can assist us and where to focus in the
-beginning. Roy showed us the progress they made so far and which tolls they have already developed.
+beginning. Roy showed us the progress they have made so far and which tools they have already developed.
