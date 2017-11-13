@@ -26,4 +26,15 @@ We chose to work on option number 1 because we found it to be the most challengi
 
 We met with Yossi and Roiy which is the CTO of Vicarius. They explained us about how<br>
 they want the project to look like which programs can assist us and where to focus in the<br>
-beginning. Roiy showed us the progress they have made so far and which tools they have already developed.
+beginning.<br> Roiy showed us the progress they have made so far and which tools they have already developed.
+
+***
+
+**Date:** 6.11.17
+**Houre:** 13:30
+**Location:** Azrieli Collage
+
+We introduced the project to Shimrit and explained her what exactly our plan for the beginning.<br>
+Shimrit gave us some comments and focused us on the important part of the project.<br>
+We understood the scale of this project and that we have to minimise the part that maps system calls<br>
+for each process and focus on one to five process in order for us to complete the project on time.
