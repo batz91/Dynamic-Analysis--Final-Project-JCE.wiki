@@ -30,9 +30,9 @@ beginning.<br> Roiy showed us the progress they have made so far and which tools
 
 ***
 
-**Date:** 6.11.17
-**Hour:** 13:30
-**Location:** Azrieli Collage
+**Date:** 6.11.17<br>
+**Hour:** 13:30<br>
+**Location:** Azrieli Collage<br>
 
 We introduced the project to Shimrit and explained her what exactly our plan for the beginning.<br>
 Shimrit gave us some comments and focused us on the important part of the project.<br>
