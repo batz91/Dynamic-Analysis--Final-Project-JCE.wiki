@@ -54,3 +54,20 @@ So we started looking at the javascript api for program implementation of frida 
 interceptor which with a given module name and function within the module return a pointer to the location
 of this function and you can also provide it with a callback function which has a state of onEnter
 which is called when a the function we trace is called. This is exactly what we need.
+
+***
+
+**Date:** 16.11.17<br>
+**Hour:** 9:30<br>
+**Location:** Azrieli Collage<br>
+
+In the meeting with Yossi and Roiy they told us that they want our project to work on Linux so we needed
+to write the project in c or c++ language for it to work on Linux OS. Luckily for us frida has it code
+written in a lot of languages and one of them is c.<br>
+We downloaded the frida core c api and ran the example that was built in the frida c project.
+We than studied each section of the program to see what it does. We found out that in order for us
+to inject a javascript code to a given process and intercept its functions we need a couple of things:
+1. The process id<br>
+2. what modules is this process use<br>
+3. what functions hides inside a given module<br>
+We understood that we have to meet with Vicarius team again to see where we go from here.
