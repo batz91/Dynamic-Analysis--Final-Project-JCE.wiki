@@ -104,6 +104,8 @@ that is written in c# and one that is written in c++. The c# code was more baked
 wrote the part that was in charge of communicating between the different threads and the pipe and it was well
 tested. while the c code didn't also the c code did not install and uninstall the filter driver correctly. We tried fixing the c code and making it work for our needs but we soon understood we don't have enough time to make it work so we started focusing on the c# code.
 
+***
+
 **Date:** 6.12.17<br>
 **Hour:** 10:00<br>
 **Location:** Azrieli Collage<br>
@@ -114,6 +116,8 @@ We then choose to work with xml files but soon realised that to search within an
 We than choose to go back to sql and write a table for each process that we intercept. inside the table
 we we hold the module that it is using.
 
+***
+
 **Date:** 10.12.17<br>
 **Hour:** 10:00<br>
 **Location:** Azrieli Collage<br>
@@ -122,6 +126,7 @@ We started writing an sql class that will support inserting values and searching
 for each module that we want to inspect, to hold the functions name and how many times it was called.
 We decided to write 2 sql classes one for the exe and one for the dlls.
 
+***
 
 **Date:** 14.12.17<br>
 **Hour:** 10:00<br>
@@ -133,6 +138,8 @@ visual studio tool and will not work on other OS then windows. After Hours searc
 conclusion that it is the only working option. we than started searching on line to see how we use this
 tool programatically.
 
+***
+
 **Date:** 19.12.17<br>
 **Hour:** 10:00<br>
 **Location:** Azrieli Collage<br>
@@ -141,12 +148,15 @@ We started working on the dumbing command fix the code to look more allegiant. W
 that takes the dumpbin output and cuts the relevant function name part and also added a part that finds
 the process id for later use.
 
+***
 
 **Date:** 24.12.17<br>
 **Hour:** 10:00<br>
 **Location:** Azrieli Collage<br>
 
 We made some test for the data base we wrote.
+
+***
 
 **Date:** 28.12.17<br>
 **Hour:** 10:00<br>
