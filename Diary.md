@@ -45,10 +45,10 @@ for each process and focus on one to five process in order for us to complete th
 **Hour:** 9:30<br>
 **Location:** Azrieli Collage<br>
 
-In the last meeting with Yossi and Roiy they Showed us A tool called frida which is an open source<br>
-tool for Dynamic instrumentation, reverse-engineers, and security researchers for developers.<br>
+In the last meeting with Yossi and Roiy they Showed us A tool called frida which is an open source
+tool for Dynamic instrumentation, reverse-engineers, and security researchers for developers.
 We started exploring frida to see what it can do.<br> 
-We started by installing frida cli and play with some commands. We saw that it can attach it self in<br>
+We started by installing frida cli and play with some commands. We saw that it can attach it self in
 to a given process and with a given regex for a function name it can trace when this function is called.<br> 
 So we started looking at the javascript api for program implementation of frida and found a tool called<br> interceptor which with a given module name and function within the module return a pointer to the location<br>
 of this function and you can also provide it with a callback function which has a state of onEnter<br>
