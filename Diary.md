@@ -58,7 +58,7 @@ which is called when a the function we trace is called. This is exactly what we 
 ***
 
 **Date:** 16.11.17<br>
-**Hour:** 9:30<br>
+**Hour:** 10:00<br>
 **Location:** Azrieli Collage<br>
 
 In the meeting with Yossi and Roiy they told us that they want our project to work on Linux so we needed
@@ -70,4 +70,25 @@ to inject a javascript code to a given process and intercept its functions we ne
 1. The process id<br>
 2. what modules is this process use<br>
 3. what functions hides inside a given module<br><br>
-We understood that we have to meet with Vicarius team again to see where we go from here.
+We understood that we have to speak with Vicarius team again to see where we go from here.
+
+***
+
+**Date:** 19.11.17<br>
+**Hour:** 12:00<br>
+**Location:** Azrieli Collage<br>
+
+We spoke with Yossi on the phone and explained him where we have got so far. Yossi told us that what we
+ned is IAT-Hooking which is a well documented technique for intercepting calls to imported functions.
+We found an open source project online which implements this technique. We started exploring the code
+to see how we modify it to our needs. However we found out that it only work for 32bit process and we want
+to support 64bit process as well. We called Yossi again to tell him what we found out, Yossi told us that
+he also wrote a filter driver that does the exact thing and he want us to meat him to explain how it works.
+
+***
+
+**Date:** 22.11.17<br>
+**Hour:** 13:00<br>
+**Location:** Vicarius office<br>
+
+We met with Yossi, he sowed us how the filter driver works what each section in the code does what are the outputs and what we need to change in order for it to work for our purposes
