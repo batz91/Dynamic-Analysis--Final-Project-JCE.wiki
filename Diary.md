@@ -91,4 +91,69 @@ he also wrote a filter driver that does the exact thing and he want us to meat h
 **Hour:** 13:00<br>
 **Location:** Vicarius office<br>
 
-We met with Yossi, he sowed us how the filter driver works what each section in the code does what are the outputs and what we need to change in order for it to work for our purposes
+We met with Yossi, he sowed us how the filter driver works what each section in the code does what are the outputs and what we need to change in order for it to work for our purposes.
+
+***
+
+**Date:** 29.11.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We started by downloading Vicarius filter driver and making it worked on our systems. Yossi gave us a code
+that is written in c# and one that is written in c++. The c# code was more baked which means that that he already
+wrote the part that was in charge of communicating between the different threads and the pipe and it was well
+tested. while the c code didn't also the c code did not install and uninstall the filter driver correctly. We tried fixing the c code and making it work for our needs but we soon understood we don't have enough time to make it work so we started focusing on the c# code.
+
+**Date:** 6.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We needed a data base that will hold for us which process uses which dll and will be easy to search in.
+We started thinking about sqlite library but we soon understood that we cannot expand coulombs dynamically.
+We then choose to work with xml files but soon realised that to search within an xml file will take more time.
+We than choose to go back to sql and write a table for each process that we intercept. inside the table
+we we hold the module that it is using.
+
+**Date:** 10.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We started writing an sql class that will support inserting values and searching values. We also needed a table
+for each module that we want to inspect, to hold the functions name and how many times it was called.
+We decided to write 2 sql classes one for the exe and one for the dlls.
+
+
+**Date:** 14.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We start working on extracting functions name from a dll. in the meeting with Yossi he told us that there is
+a tool for visual studio that does the exact thing and it called dumpbin the only problem was that it is a
+visual studio tool and will not work on other OS then windows. After Hours searching online we came to a
+conclusion that it is the only working option. we than started searching on line to see how we use this
+tool programatically.
+
+**Date:** 19.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We started working on the dumbing command fix the code to look more allegiant. We also found a command
+that takes the dumpbin output and cuts the relevant function name part and also added a part that finds
+the process id for later use.
+
+
+**Date:** 24.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We made some test for the data base we wrote.
+
+**Date:** 28.12.17<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We started working on the frida part. We exported the c code to a dll and and called it for our own c# code.
+we than started sending commands from the c# code to the frida function to execute. We than discovered that
+frida can't attach it self to every function in a module and that it searches the module table to see if it 
+has been loaded and if not it returns null. After speaking with yossi we came to a conclusion that we cannot
+support attachment failings in frida.
