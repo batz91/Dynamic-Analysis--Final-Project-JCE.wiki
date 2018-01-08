@@ -69,5 +69,5 @@ We than studied each section of the program to see what it does. We found out th
 to inject a javascript code to a given process and intercept its functions we need a couple of things:
 1. The process id<br>
 2. what modules is this process use<br>
-3. what functions hides inside a given module<br>
+3. what functions hides inside a given module<br><br>
 We understood that we have to meet with Vicarius team again to see where we go from here.
