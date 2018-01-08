@@ -49,7 +49,8 @@ In the last meeting with Yossi and Roiy they Showed us A tool called frida which
 tool for Dynamic instrumentation, reverse-engineers, and security researchers for developers.
 We started exploring frida to see what it can do.<br> 
 We started by installing frida cli and play with some commands. We saw that it can attach it self in
-to a given process and with a given regex for a function name it can trace when this function is called.<br> 
-So we started looking at the javascript api for program implementation of frida and found a tool called<br> interceptor which with a given module name and function within the module return a pointer to the location<br>
-of this function and you can also provide it with a callback function which has a state of onEnter<br>
+to a given process and with a given regex for a function name it can trace when this function is called. 
+So we started looking at the javascript api for program implementation of frida and found a tool called
+interceptor which with a given module name and function within the module return a pointer to the location
+of this function and you can also provide it with a callback function which has a state of onEnter
 which is called when a the function we trace is called. This is exactly what we need.
