@@ -167,3 +167,25 @@ we than started sending commands from the c# code to the frida function to execu
 frida can't attach it self to every function in a module and that it searches the module table to see if it 
 has been loaded and if not it returns null. After speaking with yossi we came to a conclusion that we cannot
 support attachment failings in frida.
+
+***
+
+**Date:** 3.1.18<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
+
+We now have everting working but we needed to find a way to make fired communicate with our database.
+We found out that frida team also included an sqlite support in their javascript api, so we implemented
+it in out code.
+
+***
+
+**Date:** 8.1.18<br>
+**Hour:** 10:00<br>
+**Location:** Tel Aviv, Gal House<br>
+
+We started working on the test program and code modification. We also made some tests to see if everything work
+as it should.
+
+
+
