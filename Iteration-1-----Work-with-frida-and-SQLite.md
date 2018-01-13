@@ -13,7 +13,7 @@ and continue to build the main functionality of our Project.
 
 ## Task Management
 - [Main Task Board](https://github.com/batz91/Dynamic-Analysis--Final-Project-JCE/projects/1)
-#### links to [issues](https://github.com/batz91/Tlushi/milestone/2) and boards
+#### links to [issues](https://github.com/batz91/Dynamic-Analysis--Final-Project-JCE/milestone/2) and boards
 #### Total Estimation
 4 week
 
@@ -25,4 +25,4 @@ We continued writing the project. We learned about the possibilities Frida gives
 * Frida
 * SQLite
 
-## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase)] Planning
+## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase)] 
