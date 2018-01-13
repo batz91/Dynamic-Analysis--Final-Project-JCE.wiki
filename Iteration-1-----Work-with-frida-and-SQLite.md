@@ -25,4 +25,4 @@ We continued writing the project. We learned about the possibilities Frida gives
 * Frida
 * SQLite
 
-## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase)] 
+## Next [Iteration 2 - Alpha](../Iteration-2---Alpha)
