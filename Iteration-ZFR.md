@@ -21,4 +21,4 @@
 - Vicarius Filter Driver.
 - SQLite Database.
 - Frida.
-## Next [Iteration 1- Work with frida and SQLite](../../wiki/Iteration-1-----Work-with-frida-and-SQLite)
+## Next [Iteration 1- Work with frida and SQLite](../wiki/Iteration-1-----Work-with-frida-and-SQLite)
