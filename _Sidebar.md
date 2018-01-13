@@ -5,3 +5,5 @@
     * [Iteration 2 - Alpha](./Iteration-2---Alpha)
   * [Diary](./Diary)
   * [Project Management Board](https://github.com/batz91/Dynamic-Analysis--Final-Project-JCE/projects/1)
+  * Software Design:
+    * [Software first design](./Software-design)
