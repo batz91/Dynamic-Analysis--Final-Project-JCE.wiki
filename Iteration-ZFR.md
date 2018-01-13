@@ -21,4 +21,4 @@
 - Vicarius Filter Driver.
 - SQLite Database.
 - Frida.
-## Next [[Iter1-MVP](https://github.com/batz91/Tlushi/wiki/Iter1-MVP)] Planning
+## Next [Iteration 1- Work with frida and SQLite](../../wiki/Iteration-1-----Work-with-frida-and-SQLite)
