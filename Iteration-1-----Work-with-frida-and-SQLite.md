@@ -25,4 +25,4 @@ We continued writing the project. We learned about the possibilities Frida gives
 * Frida
 * SQLite
 
-## Next [Iteration 2 - Alpha](../../Iteration-2---Alpha)
+## Next [Iteration 2 - Alpha](../Iteration-2---Alpha)
