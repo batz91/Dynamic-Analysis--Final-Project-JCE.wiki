@@ -187,5 +187,18 @@ it in out code.
 We started working on the test program and code modification. We also made some tests to see if everything work
 as it should.
 
+***
 
+**Date:** 21.1.18<br>
+**Hour:** 10:00<br>
+**Location:** Azrieli Collage<br>
 
+We presented to Shimrit the project until the alpha stage. We've received suggestions for improvement. We talked about the continuation of the project.
+
+***
+
+**Date:** 28.1.18<br>
+**Hour:** 9:00<br>
+**Location:** Tel Aviv, Gal House<br>
+
+We met to close the final tasks of the alpha stage and prepare the video for submission.
