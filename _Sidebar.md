@@ -9,3 +9,4 @@
     * [Software first design](./Software-design)
     * [Software Alpha design](./Software-Alpha-Design)
     * [Sequence diagram](./Sequence-Diagram)
+    * [Class diagram](./Class-Diagram)
