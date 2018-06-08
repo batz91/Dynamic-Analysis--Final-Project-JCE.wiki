@@ -1,4 +1,4 @@
-## Iteration 2 - Alpha
+## Iteration 3 - Final project
 
 In this iteration we want to present the alpha.
 
