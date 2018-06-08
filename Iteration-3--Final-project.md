@@ -1,6 +1,6 @@
 ## Iteration 3 - Final project
 
-In this iteration we want to present the alpha.
+In this iteration we want to present the final project.
 
 ## Iteration Goals
 
