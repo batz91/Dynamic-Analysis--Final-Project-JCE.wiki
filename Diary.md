@@ -213,6 +213,14 @@ We met with Yossi to present him what we have accomplish so far he was pleases a
 write a small GUI for the project to make it easer for us to test everything and for future progress.
 we started speaking about the second stage of the project and how we should implement the learning machine and which programs can simulate hacks
 
+***
+
+**Date:** 15.4.18<br>
+**Hour:** 16:00<br>
+**Location:** Azrieli Collage<br>
+
+We met with Assaf Spanier to discuss the implementation of the machine learning phase. He started the conversation
+by telling us that we must first tag our data if we don't have a tagged data than we can't build a learning machine.
 
 ***
 
@@ -222,6 +230,66 @@ we started speaking about the second stage of the project and how we should impl
 
 We met with Assaf Spanier to discuss the implementation of the machine learning phase. He started the conversation
 by telling us that we must first tag our data if we don't have a tagged data than we can't build a learning machine.
+
+***
+
+**Date:** 13.5.18<br>
+**Hour:** 13:00<br>
+**Location:** Azrieli Collage<br>
+
+We met with Shimrit to see how continue from here, can we tag the data, or we should change directions.
+In the end we came to a conclusion that this is not the right way to go. instead we will try to look
+for patterns with heavy hitters algorithm and build a dictionary of words. The letters will
+be the functions names and the words will be all the possible patterns. once we have the dictionary 
+we can build a state machine with aho-corasick.
+
+***
+ 
+**Date:** 20.5.18<br>
+**Hour:** 12:00<br>
+**Location:** Vicarius office<br>
+
+We met again with Yossi and this time Roiy we show them the GUI that we made and told them what we have discussed
+with Shimrit. They showed us what we can search for exploits and what functions are suspicious.
+
+***
+
+**Date:** 25.5.18<br>
+**Hour:** 9:00<br>
+**Location:** Azrieli Collage<br>
+
+We started researching for heavy hitters algorithm and found that its not really suits us we than started looking for different patterns searching algorithm and found one that met our demands.
+
+***
+
+**Date:** 1.6.18<br>
+**Hour:** 9:00<br>
+**Location:** Azrieli Collage<br>
+
+We searched for exploits and found a small guid that explain how to make a program call a functions of
+your desire we started building a small program for it  
+
+
+***
+
+**Date:** 5.6.18<br>
+**Hour:** 9:00<br>
+**Location:** Azrieli Collage<br>
+
+We searched for exploits and found a small guid that explain how to make a program call a functions of
+your desire we started building a small program for it and chose notepad for the presentation.
+
+
+***
+
+**Date:** 10.6.18<br>
+**Hour:** 9:00<br>
+**Location:** Azrieli Collage<br>
+
+start implementing the aho-corasick algorithm and running tests
+
+
+
 
 
 
