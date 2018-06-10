@@ -202,3 +202,27 @@ We presented to Shimrit the project until the alpha stage. We've received sugges
 **Location:** Tel Aviv, Gal House<br>
 
 We met to close the final tasks of the alpha stage and prepare the video for submission.
+
+***
+
+**Date:** 20.2.18<br>
+**Hour:** 12:00<br>
+**Location:** Vicarius office<br>
+
+We met with Yossi to present him what we have accomplish so far he was pleases and recommended us to
+write a small GUI for the project to make it easer for us to test everything and for future progress.
+we started speaking about the second stage of the project and how we should implement the learning machine and which programs can simulate hacks
+
+
+***
+
+**Date:** 15.4.18<br>
+**Hour:** 16:00<br>
+**Location:** Azrieli Collage<br>
+
+We met with Assaf Spanier to discuss the implementation of the machine learning phase. He started the conversation
+by telling us that we must first tag our data if we don't have a tagged data than we can't build a learning machine.
+
+
+
+
